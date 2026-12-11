@@ -38,7 +38,7 @@ Learners often have no simple way to find someone to exchange skills with, so th
 | File uploads | Multer |
 | Email | Nodemailer (Brevo SMTP) with SendGrid fallback |
 | Video calls | WebRTC (HTTP-based signaling in Express) and Google Meet links |
-| Deployment | [FILL IN: platform] |
+| Deployment | [Vercel] |
 
 ## Architecture
 
